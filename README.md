@@ -1,6 +1,6 @@
 # Link Clicks
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-link-clicks.svg)](https://packagist.org/packages/datlechin/flarum-link-clicks) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-link-clicks.svg)](https://packagist.org/packages/datlechin/flarum-link-clicks)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-link-clicks.svg)](https://packagist.org/packages/datlechin/flarum-link-clicks) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-link-clicks.svg)](https://packagist.org/packages/datlechin/flarum-link-clicks) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 Shows how many people opened each link in a post.
 
@@ -152,6 +152,10 @@ Extraction, rendering, recording, analytics, GDPR and the console commands all p
 
 ## Sponsors
 
-If this is useful, [sponsoring on GitHub](https://github.com/sponsors/datlechin) helps me keep maintaining it.
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
 
-[Packagist](https://packagist.org/packages/datlechin/flarum-link-clicks) · [GitHub](https://github.com/datlechin/flarum-link-clicks) · [Discuss](https://discuss.flarum.org/d/39223)
+## Links
+
+- [Packagist](https://packagist.org/packages/datlechin/flarum-link-clicks)
+- [GitHub](https://github.com/datlechin/flarum-link-clicks)
+- [Discuss](https://discuss.flarum.org/d/39223)
